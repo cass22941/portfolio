@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casswell Matimba | Portfolio</title> <!-- FIXED: More descriptive title for SEO -->
+
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS file -->
+  <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="wallpaper.jpg" as="image">
+   <link rel="icon" href="/favicon.ico">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#home" class="logo">Web Dev</a>
+
+    <!-- FIXED: Button group for better layout -->
+    <div class="nav-buttons">
+      <a href="cv/Casswell.CV.docx" download class="cv-btn">Download CV</a>
+      <!-- FIXED: Added aria-label and role for accessibility -->
+      <button class="nav-toggle" aria-label="Toggle navigation menu" role="button">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#project">Projects</a></li> <!-- FIXED: plural consistency -->
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Full-Stack Web Developer</h1>
+      <p>
+        Hi, I’m <strong>Casswell Baloyi</strong> – a Full Stack Web Developer passionate about building modern, responsive, and user-friendly web applications. 
+        I specialize in web development using <b>Node.js, Express, and MongoDB</b> for backend solutions, and <b>HTML, CSS, and JavaScript</b> for frontend design.
+      </p>
+      <p class="highlight">Specializing in modern web development — both front-end & back-end</p>
+      <a href="#project" class="cta-button">View My Work</a>
+    </div>
+
+    <div class="hero-image">
+      <!-- FIXED: Added loading="lazy" for performance -->
+     <img src="wallpaper.jpg" alt="Profile picture of Casswell Matimba" class="profile-image" loading="eager">
+  <noscript>
+    <img class="profile-image" src="wallpaper.jpg" alt="Profile picture of Casswell Matimba">
+  </noscript>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Technical Expertise</h2>
+    <div class="skills-grid">
+      <div class="skills-card">
+        <i class="fa-solid fa-code"></i>
+        <h3>Front-End Development</h3>
+        <p>HTML, CSS, JavaScript, React</p>
+      </div>
+
+      <div class="skills-card">
+        <i class="fa-solid fa-server"></i>
+        <h3>Back-End Development</h3>
+        <p>Node.js, Express, MongoDB</p>
+      </div>
+
+      <div class="skills-card">
+        <i class="fa-solid fa-paintbrush"></i>
+        <h3>UI/UX Design</h3>
+        <p>Figma, Adobe XD</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="project" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>A real-time weather app using OpenWeather API.</p>
+        <a href="https://cass22941.github.io/weather-app/" target="_blank" rel="noopener noreferrer">View Project</a> <!-- FIXED: Added noreferrer -->
+      </div>
+      <div class="project-card">
+        <h3>Contact Manager</h3>
+        <p>Full-stack CRUD app with Node.js, Express, MongoDB.</p>
+        <a href="https://github.com/cass22941/contact-manager" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A modern responsive calculator web app.</p>
+        <a href="https://cass22941.github.io/calculator/" target="_blank" rel="noopener noreferrer">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <!-- FIXED: Changed from mailto to backend form handler for real linking -->
+    <form id="contactForm">
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+      <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- FIXED: Placeholder for confirmation -->
+    <p id="formStatus" class="form-status"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Casswell Matimba. All rights reserved.</p> <!-- FIXED: Updated year -->
+    <div class="social-links">
+      <a href="mailto:casswellmatimba1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/cass22941" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/casswellmatimba" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+      <a href="https://facebook.com/ca.ss" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/27663641101" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+    </div>  
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
